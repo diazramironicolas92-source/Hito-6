@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+}
+
+.header-pizzeria {
+  min-height: 230px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url(./assets/img/Header.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 30px 15px;
+}
+
+.header-pizzeria h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.header-pizzeria p {
+  margin-bottom: 0;
+}
+
+.pizza-card {
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.pizza-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.pizza-ingredients {
+  min-height: 48px;
+}
+
+@media (max-width: 576px) {
+  .header-pizzeria h1 {
+    font-size: 1.7rem;
+  }
+}
+
+.form-page {
+  width: 100%;
+  max-width: 570px;
+  flex: 1;
+  padding-top: 16px;
+  padding-bottom: 30px;
+}
+
+.form-container {
+  width: 100%;
+}
+
+.form-container h2 {
+  font-size: 1.6rem;
+  color: #343a40;
+}
+
+.form-container .form-label {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.form-container .form-control {
+  font-size: 0.9rem;
+}
+.pizza-card {
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.pizza-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.pizza-ingredients {
+  min-height: 48px;
+  padding-left: 1.25rem;
+}
